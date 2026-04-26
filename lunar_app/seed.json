@@ -1,0 +1,94 @@
+{
+  "categories": {
+    "cat1": {
+      "name": "Rings",
+      "iconUrl": "",
+      "order": 1
+    },
+    "cat2": {
+      "name": "Necklaces",
+      "iconUrl": "",
+      "order": 2
+    },
+    "cat3": {
+      "name": "Earrings",
+      "iconUrl": "",
+      "order": 3
+    },
+    "cat4": {
+      "name": "Bangles",
+      "iconUrl": "",
+      "order": 4
+    }
+  },
+  "products": {
+    "prod1": {
+      "name": "Gold Ring 22K",
+      "description": "Beautiful 22 karat gold ring, perfect for daily wear and special occasions.",
+      "categoryId": "cat1",
+      "categoryName": "Rings",
+      "imageUrls": [],
+      "basePrice": 5500,
+      "currentPrice": 5500,
+      "unit": "gram",
+      "isAvailable": true,
+      "updatedAt": "2025-01-01T00:00:00.000Z"
+    },
+    "prod2": {
+      "name": "Gold Necklace 22K",
+      "description": "Elegant 22 karat gold necklace with traditional design, ideal for weddings.",
+      "categoryId": "cat2",
+      "categoryName": "Necklaces",
+      "imageUrls": [],
+      "basePrice": 5500,
+      "currentPrice": 5500,
+      "unit": "gram",
+      "isAvailable": true,
+      "updatedAt": "2025-01-01T00:00:00.000Z"
+    },
+    "prod3": {
+      "name": "Gold Earrings 22K",
+      "description": "Classic gold earrings in 22 karat, lightweight and elegant design.",
+      "categoryId": "cat3",
+      "categoryName": "Earrings",
+      "imageUrls": [],
+      "basePrice": 5500,
+      "currentPrice": 5500,
+      "unit": "gram",
+      "isAvailable": true,
+      "updatedAt": "2025-01-01T00:00:00.000Z"
+    },
+    "prod4": {
+      "name": "Gold Bangles 22K",
+      "description": "Traditional gold bangles in 22 karat, perfect for festive occasions.",
+      "categoryId": "cat4",
+      "categoryName": "Bangles",
+      "imageUrls": [],
+      "basePrice": 5500,
+      "currentPrice": 5500,
+      "unit": "gram",
+      "isAvailable": true,
+      "updatedAt": "2025-01-01T00:00:00.000Z"
+    }
+  },
+  "banners": {
+    "ban1": {
+      "title": "New Arrivals 2025",
+      "imageUrl": "",
+      "isActive": true,
+      "order": 1
+    },
+    "ban2": {
+      "title": "Wedding Collection",
+      "imageUrl": "",
+      "isActive": true,
+      "order": 2
+    }
+  },
+  "dailyPrices": {
+    "latest": {
+      "price": 5500,
+      "updatedAt": "Today"
+    }
+  }
+}
